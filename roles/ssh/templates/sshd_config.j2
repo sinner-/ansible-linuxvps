@@ -1,4 +1,9 @@
 ListenAddress {{ wireguard.interface_address }}
+HostKey /etc/ssh/ssh_host_mldsa44_ed25519_key
+HostKeyAlgorithms ssh-mldsa44-ed25519
+PubkeyAcceptedAlgorithms ssh-mldsa44-ed25519
+KexAlgorithms mlkem1024nistp384-sha384
+Ciphers aes256-gcm@openssh.com,chacha20-poly1305@openssh.com
 AllowUsers root
 AddressFamily inet
 PubkeyAuthentication no
