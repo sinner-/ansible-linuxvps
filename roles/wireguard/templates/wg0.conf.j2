@@ -6,5 +6,6 @@ PrivateKey = {{wireguard_private_key}}
 {% for peer in wireguard.peers %}
 [Peer]
 PublicKey = {{peer.public_key}}
+PresharedKey = {{wireguard_preshared_keys[peer.allowed_ip]}}
 AllowedIPs = {{peer.allowed_ip}}
 {% endfor %}
