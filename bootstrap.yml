@@ -103,7 +103,7 @@
         state: latest
     - name: generate SSH host key
       command:
-        cmd: ssh-keygen -q -t mldsa44-ed25519 -N '' -C root@cloud -f /etc/ssh/ssh_host_mldsa44_ed25519_key
-        creates: /etc/ssh/ssh_host_mldsa44_ed25519_key
+        cmd: ssh-keygen -q -t ed25519 -N '' -C root@cloud -f /etc/ssh/ssh_host_ed25519_key
+        creates: /etc/ssh/ssh_host_ed25519_key
     - name: reboot
       reboot:
